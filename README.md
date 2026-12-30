@@ -12,3 +12,6 @@ Six routines transcribed from Shared_PPL_Strength_Updated(1).pdf. Editing a temp
 
 ## Local test
 Run python3 -m http.server 8000 from this directory, then open http://localhost:8000. Service workers require localhost or HTTPS. Neither Safari-only nor installed PWA storage should be assumed to sync; transfer with backup if needed.
+
+## Detailed workout logging (v2)
+Quick logging remains available. Use Log full workout or Details on an existing session for expandable warm-up, workout, post-workout cardio and recovery sections. Add activities with optional minutes; add/remove exercises using the routine library, optional alternative exercises, or custom names. Record actual sets, reps and load in pounds. The original routine snapshot is preserved separately. V2 backups include activity lists and selected session exercises; V1 backups remain accepted. Local storage key remains unchanged.
