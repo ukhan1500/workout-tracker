@@ -15,3 +15,6 @@ Run python3 -m http.server 8000 from this directory, then open http://localhost:
 
 ## Detailed workout logging (v2)
 Quick logging remains available. Use Log full workout or Details on an existing session for expandable warm-up, workout, post-workout cardio and recovery sections. Add activities with optional minutes; add/remove exercises using the routine library, optional alternative exercises, or custom names. Record actual sets, reps and load in pounds. The original routine snapshot is preserved separately. V2 backups include activity lists and selected session exercises; V1 backups remain accepted. Local storage key remains unchanged.
+
+## Unified workout logging (v3)
+One log form, four section tabs (warm-up, workout, cardio, recovery). Choose a routine and duration, optionally record exercises, activity minutes and warm-up/cardio distance in miles, then mark completed. Create personal templates under Routines, with a name, default duration, optional exercises and notes. Past sessions retain the original routine snapshot. V3 backups include custom routines, workout minutes and mileage; V1/V2 backups remain accepted. Merge adds new routine and log IDs, keeping local conflicts.
