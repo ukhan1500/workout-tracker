@@ -18,3 +18,6 @@ Quick logging remains available. Use Log full workout or Details on an existing 
 
 ## Unified workout logging (v3)
 One log form, four section tabs (warm-up, workout, cardio, recovery). Choose a routine and duration, optionally record exercises, activity minutes and warm-up/cardio distance in miles, then mark completed. Create personal templates under Routines, with a name, default duration, optional exercises and notes. Past sessions retain the original routine snapshot. V3 backups include custom routines, workout minutes and mileage; V1/V2 backups remain accepted. Merge adds new routine and log IDs, keeping local conflicts.
+
+## Routine management (v4)
+Every template (including the six built-in PPL routines) can be renamed, edited and deleted. All routines may be deleted; create a new one before logging another session. Restore missing original PPL templates without changing custom routines. Completed workouts always retain their own routine snapshots.
