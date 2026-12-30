@@ -21,3 +21,6 @@ One log form, four section tabs (warm-up, workout, cardio, recovery). Choose a r
 
 ## Routine management (v4)
 Every template (including the six built-in PPL routines) can be renamed, edited and deleted. All routines may be deleted; create a new one before logging another session. Restore missing original PPL templates without changing custom routines. Completed workouts always retain their own routine snapshots.
+
+## Optional routine duration (v5)
+Default routine time can be left blank. Quick Add retains the 45/60/90 minute shortcuts and manual time entry; a session can also be saved with no time. Existing duration-based templates and previous logs are preserved. Backup v5 accepts all prior versions.
